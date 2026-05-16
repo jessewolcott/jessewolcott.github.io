@@ -256,9 +256,9 @@ table {
   display: flex;
   flex-direction: column;
   align-items: center;
-  justify-content: center;
-  gap: 6px;
-  padding: 22px 16px;
+  justify-content: flex-start;
+  gap: 8px;
+  padding: 20px 14px;
   background: rgba(92, 156, 245, 0.08);
   border: 1px solid rgba(92, 156, 245, 0.2);
   border-radius: 10px;
@@ -278,16 +278,24 @@ table {
   &:visited { color: #e0e0e0; }
 }
 
+.app-card-logo {
+  width: 48px;
+  height: 48px;
+  border-radius: 10px;
+  display: block;
+  margin-bottom: 2px;
+}
+
 .app-card-name {
   font-size: 1.05rem;
   font-weight: 600;
   color: #f0f0f0;
 }
 
-.app-card-url {
-  font-size: 0.8rem;
-  color: #888;
-  letter-spacing: 0.02em;
+.app-card-desc {
+  font-size: 0.82rem;
+  line-height: 1.35;
+  color: #aaa;
 }
 
 @media screen and (max-width: 400px) {
