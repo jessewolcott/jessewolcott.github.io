@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#1e1b4b"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </radialGradient>
+    <radialGradient id="glow" cx="50%" cy="80%" r="40%">
+      <stop offset="0%" stop-color="#f97316" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#f97316" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <!-- Background circle -->
+  <circle cx="50" cy="50" r="50" fill="url(#bg)"/>
+  <!-- Orange glow underneath flame -->
+  <ellipse cx="50" cy="72" rx="24" ry="14" fill="url(#glow)"/>
+  <!-- Outer flame (dark orange-red) -->
+  <path d="M50 88 C28 77 16 57 24 39 C29 24 39 13 46 5 C47 12 50 17 50 15 C50 17 53 12 54 5 C61 13 71 24 76 39 C84 57 72 77 50 88 Z" fill="#c2410c"/>
+  <!-- Mid flame (brand orange) -->
+  <path d="M50 75 C35 65 28 49 34 36 C39 25 45 18 50 9 C55 18 61 25 66 36 C72 49 65 65 50 75 Z" fill="#f97316"/>
+  <!-- Bright inner core (amber) -->
+  <path d="M50 62 C41 54 36 42 41 31 C44 23 47 17 50 11 C53 17 56 23 59 31 C64 42 59 54 50 62 Z" fill="#fbbf24"/>
+</svg>
