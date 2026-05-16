@@ -254,17 +254,16 @@ table {
 
 .app-card {
   display: flex;
-  flex-direction: column;
+  flex-direction: row;
   align-items: center;
-  justify-content: flex-start;
-  gap: 8px;
-  padding: 20px 14px;
+  gap: 12px;
+  padding: 14px 14px;
   background: rgba(92, 156, 245, 0.08);
   border: 1px solid rgba(92, 156, 245, 0.2);
   border-radius: 10px;
   color: #e0e0e0;
   text-decoration: none;
-  text-align: center;
+  text-align: left;
   transition: background 0.15s, border-color 0.15s, transform 0.15s;
 
   &:hover {
@@ -279,21 +278,29 @@ table {
 }
 
 .app-card-logo {
-  width: 48px;
-  height: 48px;
-  border-radius: 10px;
+  width: 32px;
+  height: 32px;
+  border-radius: 7px;
+  flex-shrink: 0;
   display: block;
-  margin-bottom: 2px;
+}
+
+.app-card-body {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
 }
 
 .app-card-name {
-  font-size: 1.05rem;
+  font-size: 0.95rem;
   font-weight: 600;
   color: #f0f0f0;
+  line-height: 1.2;
 }
 
 .app-card-desc {
-  font-size: 0.82rem;
+  font-size: 0.78rem;
   line-height: 1.35;
   color: #aaa;
 }
