@@ -7,8 +7,9 @@ I love to plan vacations, and when I do so, I plan them around specific bucket-l
 
 ## USA
 
-## New England
+### New England
 * Salem Cross Inn fireside dinner followed by New Haven Pizza stop 
+
 ### North Carolina
 * Catawba Falls
 
@@ -17,8 +18,33 @@ I love to plan vacations, and when I do so, I plan them around specific bucket-l
 
 ## Brazil
 
-# Brumenau
+### Brumenau
 * Brumenau Oktoberfest!
 
 ## Iceland
 * Grimsey - Orbis et Globus - 7 ton metal ball that marks the Arctic Circle. Moves 14 meters every year, and will be out to sea in less than 20.
+
+## Japan
+
+### Aomori 
+* Aomori Nebuta Matsuri 
+
+### Kawasaki
+* Kanamara Matsuri - 👀 IYKYK
+
+### Kyoto
+* Gion Matsuri
+
+### Osaka 
+* Tenjin Matsuri 
+
+### Okinawa
+* Shopping for traditional Okinawan clothing (Ryukyu) and Strong Zero on the beach
+
+## Thailand
+* EDC Thailand
+* Songkran in Bangkok
+* Phi Phi Island - Reggae Bar and Gambling with Auntie
+
+## Vietnam
+* Ha Giang Loop
