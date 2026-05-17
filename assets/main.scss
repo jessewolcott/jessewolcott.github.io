@@ -228,6 +228,89 @@ table {
   }
 }
 
+// ─── App Grid ────────────────────────────────────────────────────
+
+.landing-apps {
+  width: 100%;
+  margin-bottom: 40px;
+}
+
+.landing-apps-heading {
+  font-size: 0.85rem;
+  font-weight: 600;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: #888;
+  text-align: center;
+  margin: 0 0 16px;
+  border: none;
+}
+
+.app-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+}
+
+.app-card {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 12px;
+  padding: 14px;
+  background: rgba(92, 156, 245, 0.08);
+  border: 1px solid rgba(92, 156, 245, 0.2);
+  border-radius: 10px;
+  color: #e0e0e0;
+  text-decoration: none;
+  text-align: left;
+  transition: background 0.15s, border-color 0.15s, transform 0.15s;
+
+  &:hover {
+    background: rgba(92, 156, 245, 0.18);
+    border-color: rgba(92, 156, 245, 0.45);
+    color: #fff;
+    text-decoration: none;
+    transform: translateY(-2px);
+  }
+
+  &:visited { color: #e0e0e0; }
+}
+
+.app-card-logo {
+  width: 32px;
+  height: 32px;
+  border-radius: 7px;
+  flex-shrink: 0;
+  display: block;
+}
+
+.app-card-body {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+}
+
+.app-card-name {
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: #f0f0f0;
+  line-height: 1.2;
+}
+
+.app-card-desc {
+  font-size: 0.78rem;
+  line-height: 1.35;
+  color: #aaa;
+}
+
+@media screen and (max-width: 400px) {
+  .app-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
 // ─── Blog Listing ────────────────────────────────────────────────
 
 .post-preview {
