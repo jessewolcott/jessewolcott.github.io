@@ -212,12 +212,28 @@ table {
   }
 }
 
+.landing-link--icon {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 16px;
+}
+
+.landing-link-logo {
+  width: 28px;
+  height: 28px;
+  border-radius: 6px;
+  flex-shrink: 0;
+  display: block;
+}
+
 .landing-link--cta {
   background: #2a5ebd;
   border-color: #2a5ebd;
   color: #fff;
   font-weight: 600;
   margin-top: 8px;
+  text-align: center;
 
   &:visited { color: #fff; }
 
@@ -316,14 +332,6 @@ table {
 .landing-repos {
   width: 100%;
   margin-bottom: 40px;
-  padding: 20px;
-  background: rgba(255, 255, 255, 0.02);
-  border: 1px solid #222;
-  border-radius: 12px;
-}
-
-.landing-repos .landing-apps-heading {
-  margin-top: 0;
 }
 
 .repo-list {
@@ -334,8 +342,9 @@ table {
 
 .repo-card {
   display: flex;
-  flex-direction: column;
-  gap: 4px;
+  flex-direction: row;
+  align-items: center;
+  gap: 12px;
   padding: 12px 14px;
   background: transparent;
   border: 1px solid #2a2a2a;
@@ -352,6 +361,22 @@ table {
   }
 
   &:visited { color: #e0e0e0; }
+}
+
+.repo-card-logo {
+  width: 32px;
+  height: 32px;
+  border-radius: 7px;
+  flex-shrink: 0;
+  display: block;
+}
+
+.repo-card-body {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  min-width: 0;
+  flex: 1;
 }
 
 .repo-card-header {
