@@ -413,6 +413,9 @@ table {
 .landing-video {
   width: 100%;
   margin-bottom: 40px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
 }
 
 .video-embed {
