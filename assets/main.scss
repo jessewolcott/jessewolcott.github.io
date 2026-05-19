@@ -408,6 +408,31 @@ table {
   color: #aaa;
 }
 
+// ─── Featured Video ──────────────────────────────────────────────
+
+.landing-video {
+  width: 100%;
+  margin-bottom: 40px;
+}
+
+.video-embed {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border-radius: 8px;
+  overflow: hidden;
+  border: 1px solid #2a2a2a;
+  background: #000;
+
+  iframe {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    border: 0;
+  }
+}
+
 // ─── Blog Listing ────────────────────────────────────────────────
 
 .post-preview {
