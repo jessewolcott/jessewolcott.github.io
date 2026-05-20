@@ -436,6 +436,85 @@ table {
   }
 }
 
+// ─── Contributions Button & Modal ────────────────────────────────
+
+.landing-link--contrib {
+  width: 100%;
+  background: transparent;
+  border: 1px dashed rgba(92, 156, 245, 0.3);
+  border-radius: 10px;
+  color: #888;
+  font-size: 0.85rem;
+  padding: 10px 20px;
+  cursor: pointer;
+  font-family: inherit;
+  transition: background 0.15s, border-color 0.15s, color 0.15s;
+
+  &:hover {
+    background: rgba(92, 156, 245, 0.08);
+    border-color: rgba(92, 156, 245, 0.4);
+    color: #ccc;
+  }
+}
+
+.contrib-modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.75);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+  padding: 20px;
+
+  &[hidden] { display: none; }
+}
+
+.contrib-modal-box {
+  background: #1a1a1a;
+  border: 1px solid #2a2a2a;
+  border-radius: 12px;
+  width: 100%;
+  max-width: 900px;
+  overflow: hidden;
+}
+
+.contrib-modal-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 18px;
+  border-bottom: 1px solid #2a2a2a;
+  color: #ccc;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.contrib-modal-close {
+  background: none;
+  border: none;
+  color: #888;
+  font-size: 1rem;
+  cursor: pointer;
+  padding: 2px 6px;
+  border-radius: 4px;
+  font-family: inherit;
+  transition: color 0.15s, background 0.15s;
+
+  &:hover {
+    color: #fff;
+    background: rgba(255, 255, 255, 0.08);
+  }
+}
+
+.contrib-graph {
+  display: block;
+  width: 100%;
+  padding: 20px;
+  box-sizing: border-box;
+  background: #161616;
+}
+
 // ─── Blog Listing ────────────────────────────────────────────────
 
 .post-preview {

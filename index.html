@@ -77,6 +77,28 @@ layout: default
       <img class="landing-link-logo" src="/assets/img/social/github.svg" alt="" loading="lazy">
       <span>GitHub</span>
     </a>
+    <button class="landing-link landing-link--contrib" onclick="document.getElementById('contrib-modal').removeAttribute('hidden')">
+      View Contributions Graph
+    </button>
     <a class="landing-link landing-link--cta" href="/blog/">Read my Blog &rarr;</a>
   </nav>
 </div>
+
+<div id="contrib-modal" class="contrib-modal-overlay" hidden>
+  <div class="contrib-modal-box" role="dialog" aria-modal="true" aria-label="GitHub Contributions Graph">
+    <div class="contrib-modal-header">
+      <span>GitHub Contributions</span>
+      <button class="contrib-modal-close" aria-label="Close" onclick="document.getElementById('contrib-modal').setAttribute('hidden','')">✕</button>
+    </div>
+    <img src="https://ghchart.rshah.org/jessewolcott" alt="Jesse Wolcott's GitHub contribution graph" class="contrib-graph">
+  </div>
+</div>
+
+<script>
+  document.getElementById('contrib-modal').addEventListener('click', function(e) {
+    if (e.target === this) this.setAttribute('hidden', '');
+  });
+  document.addEventListener('keydown', function(e) {
+    if (e.key === 'Escape') document.getElementById('contrib-modal').setAttribute('hidden', '');
+  });
+</script>
