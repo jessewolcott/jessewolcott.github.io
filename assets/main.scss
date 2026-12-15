@@ -327,6 +327,94 @@ table {
   }
 }
 
+// ─── Music Alter Ego ─────────────────────────────────────────────
+
+.music-card {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 18px 20px;
+  border-radius: 14px;
+  overflow: hidden;
+  background:
+    radial-gradient(circle at 0% 50%, rgba(255, 61, 127, 0.28), transparent 55%),
+    linear-gradient(120deg, rgba(124, 58, 237, 0.22), rgba(255, 0, 51, 0.14));
+  border: 1px solid rgba(255, 61, 127, 0.35);
+  color: #e0e0e0;
+  text-decoration: none;
+  text-align: left;
+  transition: border-color 0.2s, transform 0.2s, box-shadow 0.2s;
+
+  &:hover {
+    border-color: rgba(255, 61, 127, 0.7);
+    box-shadow: 0 8px 28px rgba(255, 61, 127, 0.22);
+    color: #fff;
+    text-decoration: none;
+    transform: translateY(-2px);
+
+    .music-card-avatar { transform: rotate(-4deg) scale(1.05); }
+    .music-card-cta { background: #ff0033; }
+  }
+
+  &:visited { color: #e0e0e0; }
+}
+
+.music-card-avatar {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  flex-shrink: 0;
+  display: block;
+  object-fit: cover;
+  border: 2px solid rgba(255, 255, 255, 0.85);
+  box-shadow: 0 0 0 4px rgba(255, 61, 127, 0.35);
+  transition: transform 0.2s;
+}
+
+.music-card-body {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  flex: 1;
+  min-width: 0;
+}
+
+.music-card-name {
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: #fff;
+  line-height: 1.2;
+}
+
+.music-card-desc {
+  font-size: 0.85rem;
+  font-style: italic;
+  color: #c8c8c8;
+}
+
+.music-card-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  flex-shrink: 0;
+  padding: 8px 14px;
+  border-radius: 999px;
+  background: rgba(255, 0, 51, 0.8);
+  color: #fff;
+  font-size: 0.8rem;
+  font-weight: 600;
+  white-space: nowrap;
+  transition: background 0.2s;
+
+  svg { width: 14px; height: 14px; }
+}
+
+@media screen and (max-width: 480px) {
+  .music-card { flex-wrap: wrap; }
+  .music-card-cta { width: 100%; justify-content: center; }
+}
+
 // ─── Featured GitHub Projects ────────────────────────────────────
 
 .landing-repos {
