@@ -16,11 +16,7 @@ Left is stock. Right is mine. Same machine, same self-test, lined up from power-
 
 I didn't start with the fancy version. The BIOS (it's called 700A01) is a 512 KB chip, and I wanted to know what was in there before I started poking at it. So the first job was mapping it out: 945 functions, all of them named now.
 
-Good news: it's basically a PlayStation BIOS with Konami's own program bolted on, and about 190 KB of the chip is just *empty*. That's a lot of room for nonsense. So, naturally:
-
-![The 573 self-test screen with a cat behind it](/assets/img/2026/12/bios-the-cat-88.png)
-
-THE CAT 88. And if you look in the lower left, yes, that says KONMAI. That's staying.
+Good news: it's basically a PlayStation BIOS with Konami's own program bolted on, and about 190 KB of the chip is just *empty*. That's a lot of room for nonsense. 
 
 ## Making it move
 
