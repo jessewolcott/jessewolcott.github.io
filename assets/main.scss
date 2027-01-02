@@ -291,6 +291,9 @@ table {
   }
 
   &:visited { color: #e0e0e0; }
+
+  // An odd card out fills its whole row.
+  &:last-child:nth-child(odd) { grid-column: 1 / -1; }
 }
 
 .app-card-logo {
