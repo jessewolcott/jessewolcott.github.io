@@ -4,7 +4,7 @@ title: Okay, Now I Fixed DDR 3rdMIX Too
 author: jesse.wolcott
 ---
 
-*Updated December 30: now with eight Dancing Stage EuroMIX songs, sixty seconds on the wheel, and one alphabetical wheel with everything on it. Also, it's been tested on a real machine!*
+*Updated January 1: the disc loads faster now, [details below](#faster-loading). Before that, on December 30: eight Dancing Stage EuroMIX songs, sixty seconds on the wheel, and one alphabetical wheel with everything on it. Also, it's been tested on a real machine!*
 
 So last week I [fixed DDR 5thMIX]({% post_url 2026-12-19-DDR5thMixFix %}): sixty seconds on the song wheel and the 1st PASS songs unlocked. That should have scratched the itch. It did not. Because once you've got the tooling to crack open a 573 mix, you start looking at the *other* mixes, and then you find 3rdMIX, and then you lose a week.
 
@@ -34,7 +34,7 @@ So yeah. Fixed.
 
 ![All four AMD remixes on the wheel](/assets/img/2026/12/amd-remixes.png)
 
-Getting every song onto one game was not a "copy some files" job, which is what I naively assumed going in. Each game's audio table had to grow to 220 entries and move into free memory, along with the song database and the per-song state. The flash file table got bigger. The new audio lives in a second CD folder. The one catch: most of the added songs don't save scores, because they sit past the game's 80-song score table. They play fine, the same way Korea2's own Korean songs already worked. I can live with it.
+Getting every song onto one game was not a "copy some files" job, which is what I naively assumed going in. Each game's audio table had to grow to 220 entries and move into free memory, along with the song database and the per-song state. The flash file table got bigger. The new audio went in a second CD folder, which [came back to bite me](#faster-loading). The one catch: most of the added songs don't save scores, because they sit past the game's 80-song score table. They play fine, the same way Korea2's own Korean songs already worked. I can live with it.
 
 ## The EuroMIX songs
 
@@ -52,6 +52,22 @@ With 106 songs on a wheel, fifteen seconds isn't enough to find anything, and Ko
 
 ![Korea2 and PLUS with every song, and the omni installer menu](/assets/img/2026/12/all-songs-overview.png)
 
+## Faster loading
+
+*Added January 1.* The first version ran pretty slowly off a real disc drive, and it turns out that was mostly my fault.
+
+I'd put the added songs in a second folder on the CD. These games only remember one folder at a time. So every time you scrolled from an original song to an added one, Korea2 ran back to the start of the disc to read the folder listing again. PLUS was worse: it set the whole drive up from scratch. On an alphabetical wheel, where old and new songs are all shuffled together, that happens *a lot*. MAME's drive is basically instant, so I never saw it there.
+
+Three fixes:
+
+1. **One folder.** All 220 audio files are back together, with names short enough that Korea2 can hold the whole listing in memory. Nothing gets read twice.
+2. **Previews in wheel order.** The song previews used to be scattered around the disc. Now they sit next to each other, in the same order as the wheel, so the next preview is right there when you scroll.
+3. **Korea2 asks for 8x.** It only ever asked the drive for 2x. PLUS already asked for 8x, so now they match.
+
+I've checked all of this in MAME, where I can watch every read the game makes: the extra trips are gone on both games. What MAME can't tell me is how much faster it feels on a real drive, and I haven't timed that yet. If your drive is old and grumpy about 8x, [let me know](https://github.com/jessewolcott/DDR3rdMixFix/issues).
+
+**If you already installed an older version, you need to build a new disc and install again.** The audio files have new names, so an old install won't find them on a new disc.
+
 ## The discs
 
 Same approach as 5thMIX: everything gets built from **your own** discs with the SuperDisc installer, and it all fits on a CD-R.
@@ -66,7 +82,7 @@ PLUS gets fewer fixes because it has fewer things to fix: it doesn't have SSR or
 
 Same fine print as last time: tools and docs only, no Konami data in the repo, bring your own discs, and no, I'm not hosting ISOs. It's been tested on a real machine with no issues found, on top of a pile of MAME testing (installs, boots, the whole wheel walked on both games, a good sample of songs played). If you find a bug, [open an issue](https://github.com/jessewolcott/DDR3rdMixFix/issues).
 
-The installer menu got nicer, too. It opens on **BOOT INSTALLED**, so you can leave the cabinet set to boot from the disc and just press Start to play. That newest bit has only been through MAME so far.
+The installer menu got nicer, too. It opens on **BOOT INSTALLED**, so you can leave the cabinet set to boot from the disc and just press Start to play. That bit and the faster loading have only been through MAME so far.
 
 ## Where this came from (again)
 
