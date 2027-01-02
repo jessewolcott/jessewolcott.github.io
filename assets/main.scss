@@ -523,6 +523,14 @@ table {
   .music-card-cta { box-sizing: border-box; width: 100%; justify-content: center; }
 }
 
+// The two big cards' buttons share a width and a right edge, so they line up.
+@media screen and (min-width: 481px) {
+  .shine-card-logo { width: auto; flex: 1; min-width: 0; }
+  .shine-card-body { flex: 0 0 152px; }
+  .shine-card-desc { font-size: 0.85rem; }
+  .shine-card-cta, .music-card-cta { box-sizing: border-box; width: 152px; justify-content: center; }
+}
+
 // ─── Featured GitHub Projects ────────────────────────────────────
 
 .landing-repos {
