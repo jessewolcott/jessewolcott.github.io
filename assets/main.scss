@@ -520,7 +520,7 @@ table {
 
 @media screen and (max-width: 480px) {
   .music-card { flex-wrap: wrap; }
-  .music-card-cta { width: 100%; justify-content: center; }
+  .music-card-cta { box-sizing: border-box; width: 100%; justify-content: center; }
 }
 
 // ─── Featured GitHub Projects ────────────────────────────────────
